@@ -81,6 +81,13 @@ export const PROJECTS: Project[] = [
     icon: "/projects/biviu.svg",
     chip: "Main focus",
   },
+  {
+    name: "Biviu Maps",
+    description: "Map that ranks countries by anything.",
+    url: "https://biviu.com/maps",
+    date: "10.2026",
+    icon: "/projects/biviu.svg",
+  },
 ];
 
 export const SOCIAL = {
