@@ -88,6 +88,12 @@ export const PROJECTS: Project[] = [
     date: "10.2026",
     icon: "/projects/biviu.svg",
   },
+  {
+    name: "WorthShare",
+    description: "Skills that turn agent logs into posts.",
+    url: "https://github.com/eph5xx/worthshare",
+    date: "11.2026",
+  },
 ];
 
 export const SOCIAL = {
